@@ -551,6 +551,18 @@ window.DIGEST = {
   ]
 };
 
+// トップの「最終更新」の下に出す注目の案内（サムネイル付き）。外すときは window.PICKUP を消す。
+// image は files/ に置いた画像。until（任意）を過ぎると出さない。
+window.PICKUP = {
+  label: "ニュース",
+  title: "『歎異抄をひらく』累計70万部突破（PR TIMES）",
+  url: "https://prtimes.jp/main/html/rd/p/000000004.000191208.html",
+  image: "files/pickup-hiraku.jpg",
+  note: "家族や知人に共有してもよいとのこと",
+  date: "2026-12-02",
+  until: "2026-12-31"
+};
+
 // 月の予定一覧（yotei.html。トップの「○月の予定を確認する」から開く）。地区の日程表（PDF）を写したもの。
 // 講師・責任者・個人宅の名前は載せない。★は二千畳など先生のご縁。月が終わると表示しない。
 window.MONTHLY = [
