@@ -1,6 +1,6 @@
 // 全地区共通の案内（自動生成。手で直さない。もとは tools/line-digest/data.js の all- の項目）
 window.SHARED = {
-  "updated": "2026-11-27",
+  "updated": "2026-12-02",
   "todos": [
     {
       "id": "all-finale-rec-1130",
@@ -55,5 +55,12 @@ window.SHARED = {
       "ref": "10/27 17:19"
     }
   ],
-  "reads": []
+  "reads": [
+    {
+      "date": "2026-12-02",
+      "title": "『ひらく』70万部突破のプレスリリース（PR TIMES）。家族や知人に共有してもよいとのこと",
+      "url": "https://prtimes.jp/main/html/rd/p/000000004.000191208.html",
+      "all": true
+    }
+  ]
 };
