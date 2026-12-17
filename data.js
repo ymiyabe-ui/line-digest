@@ -3,7 +3,7 @@
 // until は締切のない案内の掲載終了日（行事の日付）。過ぎると「過ぎたもの」へ移る。
 // ref は元投稿の日時（トークで探すための目印）。
 window.DIGEST = {
-  updated: "2026-12-16",
+  updated: "2026-12-17",
   todos: [
     {
       id: "taiwa-meisho-2702",
@@ -838,9 +838,9 @@ window.GOEN = {
     { date: "2027-10-24", title: "親鸞聖人報恩講" }
   ],
   recordings: [
-    { date: "2026-09-30", until: "2026-12-16", until_time: "13:30" },
     { date: "2026-10-14", until: "2027-01-20", until_time: "13:30" },
     { date: "2026-11-25", until: "2027-02-24", until_time: "13:30" },
+    { date: "2026-12-16", until: "2027-02-24", until_time: "13:30" },
     { date: "2026-10-28", until: "2026-11-30", title: "報恩講・秋の集いフィナーレ", url: "https://www.gkt.jp/#/videos/4206" }
   ]
 };
