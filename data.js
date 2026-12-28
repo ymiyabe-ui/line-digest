@@ -30,10 +30,12 @@ window.DIGEST = {
       target: "",
       note: "2027年の財施のご縁の案内。ご縁は、①本会の運営・各地の顕正活動に使わせていただくもの、②『歎異鈔をひらく』を全人類にお届けするために使わせていただくもの、の2つ。高森先生のご恩に報いるために私たちに何がさせていただけるのかを、このご縁に共に振り返らせていただきたいとのこと。詳しい案内は、大班長さんなどからいただく。",
       links: [
-        { label: "学徒費の燈変更・みらい学徒のフォーム", url: "https://forms.gle/RoPSNHpCCh4HJ5wb7" },
-        { label: "ひらく財施のフォーム", url: "https://forms.gle/Vwu12pyqmLxQxEyv7" },
-        { label: "▶ 関連ビデオ1：浄土真宗親鸞会結成の原点", url: "https://www.gkt.jp/#/videos/1517" },
-        { label: "▶ 関連ビデオ2：歎異抄をひらくー「１５年の空白」の意義", url: "https://www.gkt.jp/#/videos/2728" }
+        { label: "学徒費の燈変更・みらい学徒のフォーム", url: "https://forms.gle/RoPSNHpCCh4HJ5wb7", primary: true },
+        { label: "ひらく財施のフォーム", url: "https://forms.gle/Vwu12pyqmLxQxEyv7", primary: true }
+      ],
+      videos: [
+        { label: "▶ 浄土真宗親鸞会結成の原点", url: "https://www.gkt.jp/#/videos/1517" },
+        { label: "▶ 歎異抄をひらくー「１５年の空白」の意義", url: "https://www.gkt.jp/#/videos/2728" }
       ],
       ref: "12/20 09:49"
     },

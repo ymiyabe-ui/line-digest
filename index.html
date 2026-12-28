@@ -68,6 +68,9 @@
   a{color:var(--link)}
   .links a.primary{background:var(--btn);border-color:var(--btn);color:#fff;font-weight:700}
   .links a{display:inline-block;margin:6px 8px 0 0;padding:5px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--link);text-decoration:none;font-size:14px}
+  /* 関連ビデオ：申込フォーム（緑）と見分けがつくよう、見出しで分けて淡いオレンジにする */
+  .vhead{font-size:13px;font-weight:700;color:var(--peach-icon);margin-top:12px}
+  .links.videos a{background:var(--peach);border-color:var(--peach-line);color:var(--ink)}
   .top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
   .side{flex:none;display:flex;flex-direction:column;align-items:flex-end;gap:8px}
   .theme{display:inline-flex;border:1px solid var(--line);border-radius:8px;background:var(--card);overflow:hidden}
@@ -161,8 +164,8 @@
   apply();
 })();
 </script>
-<script src="config.js?v=202612281036"></script>
-<script src="data.js?v=202612281036"></script>
+<script src="config.js?v=202612281042"></script>
+<script src="data.js?v=202612281042"></script>
 <script>
 // GoatCounter：config.js にサイトコードがあるときだけ、閲覧数を計測する（Cookieなし）
 (function(){
@@ -317,6 +320,12 @@
         var a = el("a",l.primary?"primary":null,l.label); a.href=l.url; a.target="_blank"; a.rel="noopener noreferrer"; ln.appendChild(a);
       });
       body.appendChild(ln);
+    }
+    if(t.videos && t.videos.length){
+      body.appendChild(el("div","vhead","関連ビデオ"));
+      var vn = el("div","links videos");
+      t.videos.forEach(function(v){ var a=el("a",null,v.label); a.href=v.url; a.target="_blank"; a.rel="noopener noreferrer"; vn.appendChild(a); });
+      body.appendChild(vn);
     }
     body.appendChild(el("div","ref","元投稿："+t.ref));
     row.appendChild(body); c.appendChild(row);
