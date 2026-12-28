@@ -81,8 +81,8 @@
   apply();
 })();
 </script>
-<script src="config.js?v=202612231806"></script>
-<script src="data.js?v=202612231806"></script>
+<script src="config.js?v=202612281036"></script>
+<script src="data.js?v=202612281036"></script>
 <script>
 // GoatCounter：config.js にサイトコードがあるときだけ、閲覧数を計測する（Cookieなし）
 (function(){
@@ -112,7 +112,7 @@
   // 今月・来月以降の分だけ出す（月が終わったら出さない）
   var box = document.getElementById("months"), M = window.MONTHLY || [];
   var cur = today0.getFullYear()+"-"+("0"+(today0.getMonth()+1)).slice(-2);
-  var shown = M.filter(function(m){ return m.month >= cur; }).sort(function(a,b){ return a.month<b.month?-1:1; });
+  var shown = M.filter(function(m){ return m.month >= cur && (!m.from || dayDiff(m.from) <= 0); }).sort(function(a,b){ return a.month<b.month?-1:1; });
   shown.forEach(function(m){
     box.appendChild(el("h2",null,m.title));
     if(m.note) box.appendChild(el("div","small",m.note));

@@ -161,8 +161,8 @@
   apply();
 })();
 </script>
-<script src="config.js?v=202612231806"></script>
-<script src="data.js?v=202612231806"></script>
+<script src="config.js?v=202612281036"></script>
+<script src="data.js?v=202612281036"></script>
 <script>
 // GoatCounter：config.js にサイトコードがあるときだけ、閲覧数を計測する（Cookieなし）
 (function(){
@@ -472,7 +472,7 @@
   function renderMonthBtn(){
     var M = window.MONTHLY || [], a = document.getElementById("monthBtn");
     var cur = today0.getFullYear()+"-"+("0"+(today0.getMonth()+1)).slice(-2);
-    var ms = M.map(function(m){ return m.month; }).filter(function(x){ return x >= cur; }).sort();
+    var ms = M.filter(function(m){ return !m.from || dayDiff(m.from) <= 0; }).map(function(m){ return m.month; }).filter(function(x){ return x >= cur; }).sort();
     if(!ms.length) return;
     document.getElementById("monthLbl").textContent = ms.map(function(x){ return +x.slice(5)+"月"; }).join("・")+"の予定";
     a.hidden = false;
